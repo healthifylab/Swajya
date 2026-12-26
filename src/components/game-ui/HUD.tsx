@@ -731,3 +731,4 @@ export function HUD({ score, stats, onPause, onFlare, onAmbush, onOpenMap }: HUD
             label="GATE"
 value={gate}
 color={gate <= 30 ? "#D6452F" : "#FFFFFF"}
+/>
