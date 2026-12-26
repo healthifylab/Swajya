@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "goal": "Rework Swarajya: Ganimi Kava into a larger, closer, mobile-ready Phaser adventure with six distinct, geographically spaced forts, 360° camera control, multiple travel modes, enterable temples, and a campaign that continues beyond Aurangzeb to its true final boss.",
+  "status": "completed",
+  "createdAt": "2025-03-08T00:00:00Z",
+  "tasks": [
+    {
+      "index": 0,
+      "name": "Set Up the Larger Game World",
+      "description": "Build the immediately playable GameScene across an approximately 6400×4800 world; spawn the hero directly into exploration with no title screen. Place six far-separated fort regions and temples in their real relative Maharashtra geography. Drive each fort's walls, bastions, gate, flag, palette, and hill/sea/step silhouette from data so all six are visually distinct. Keep the camera close by default and show location and travel-distance feedback.",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "Gameplay starts directly in GameScene with the hero and nearby terrain visible.",
+        "The world map shows six forts separated by substantial travel distances rather than clustered together.",
+        "Each fort has visibly different ramparts, bastions, gate, palette, and overall silhouette when visited or viewed on the map."
+      ],
+      "codeHints": "Build world entities in GameScene.create() from fort and temple data; use Phaser display objects or Arcade Physics groups as appropriate. Keep the template's scene startup and update flow; do not add a main menu."
+    },
+    {
+      "index": 1,
+      "name": "Add Travel, Temples, and the Full Campaign",
+      "description": "Implement RUN, RIDE, and PALKHI with HUD buttons and keyboard shortcuts: running is responsive, horse riding is faster with distinct handling, and palkhi auto-travels safely along roads. Add drag and pinch/twist camera input for unrestricted 360° orbit, retaining presets and the closer default view. Make each geographically placed temple architecturally distinct; entering its sanctum opens a darshan interior with its deity, lamps, and blessing. Treat Aurangzeb as a mid-campaign boss and...",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "RUN, RIDE, and PALKHI are selectable by touch HUD buttons and keyboard shortcuts, and each has visibly different movement or travel behavior.",
+        "The camera can be swung a full 360° around the hero, and the hero remains substantially larger on screen than before.",
+        "Entering at least two temples reveals distinct interiors with visible deities, lamps, and blessings; temple architecture and map placement differ by location."
+      ],
+      "codeHints": "Use GameScene input and update() for movement and camera state; use Phaser input events for drag and pinch/twist, and EventBus for HUD or scene-facing state. Keep travel actions integrated with the existing GameScene rather than adding a menu scene."
+    },
+    {
+      "index": 2,
+      "name": "Polish & Finish",
+      "description": "Review the complete campaign loop, boss progression, travel, temple entry/exit, restart/replay, and the existing Help screen and playability checklist. Verify keyboard and touch controls in portrait and landscape, including camera gestures and travel buttons; fix regressions until the checklist remains green. Use get_plugin_help(\"ai.jabali.leaderboard\") and report earned points to the parent window on meaningful milestones, including final game-over score or new high score. Prompt the user to...",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "Defeating Aurangzeb does not complete the campaign; the player can continue through Zulfikar Khan, Tararani's war, and the Nizam to the true final boss.",
+        "The player can restart or replay after a completed or failed run, and the Help screen and playability checklist remain accessible and green.",
+        "Keyboard and touch controls work in portrait and landscape, including movement, all travel modes, and full camera orbit without blocking gameplay controls."
+      ],
+      "codeHints": "Keep input and campaign progression in the Phaser template's GameScene and existing UI flow; emit milestone/game-over score reporting through the documented Jabali leaderboard integration. Recheck the template's pause/Help path rather than introducing a main menu."
+    }
+  ]
+}
