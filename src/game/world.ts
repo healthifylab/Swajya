@@ -687,4 +687,5 @@ export const BOSSES: BossDef[] = [
     hp: 700,
     posture: 180,
     damage: 20,
-    spee
+   },
+ };
